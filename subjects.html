@@ -22,9 +22,8 @@
 <meta name="theme-color" content="#0F2A4A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,111 +55,96 @@
 </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="chev" viewBox="0 0 24 24" fill="none"><path d="M3 4.5L11 12L3 19.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 4.5L20 12L12 19.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<header class="nav" id="nav"><div class="nav-inner">
+  <a class="brand" href="index.html"><span class="brand-mark"><svg class="chev"><use href="#chev"/></svg></span>Vanguard Tutoring</a>
+  <nav class="navlinks" aria-label="Main"><a href="subjects.html" aria-current="page">Subjects &amp; rates</a><a href="sat-act.html">SAT/ACT prep</a><a href="accelerating-math.html">Accelerating math</a><a href="index.html#tutors">Tutors</a></nav>
+  <a class="nav-pill" href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener">Free CBE diagnostic</a>
+  <a class="nav-cta" href="index.html#booking">Book a free call</a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span></button>
+</div></header>
 
-<header>
-  <nav class="wrap">
-    <a class="brand" href="index.html">
-      <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      Vanguard Tutoring
-    </a>
-    <div class="navlinks">
-      <a href="subjects.html" class="active">Subjects</a>
-      <a href="sat-act.html">SAT/ACT Prep</a>
-      <a href="accelerating-math.html">Accelerating Math</a>
-      <a href="index.html#tutors">Tutors</a>
-    </div>
-    <a class="nav-highlight" href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener"><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Free CBE Diagnostic</a>
-    <a class="nav-cta" href="index.html#booking">Book a session</a>
-  </nav>
-</header>
-
-<section class="page-hero no-border">
-  <div class="wrap">
-    <div class="breadcrumb" data-aos="fade-up"><a href="index.html">Home</a> / Subjects &amp; rates</div>
-    <div class="eyebrow" data-aos="fade-up"><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>What we cover</div>
-    <h1 data-aos="fade-up" data-aos-delay="80">Subjects, grade levels, and rates.</h1>
-    <p class="sub" data-aos="fade-up" data-aos-delay="160">One team, four subjects — from foundational reading and math through AP coursework and SAT/ACT prep.</p>
-  </div>
-</section>
-
-<section class="no-border tight">
-  <div class="wrap">
-    <div class="photo-band photo-duotone" style="height:240px;" data-aos="fade-up">
-      <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=1600&auto=format&fit=crop&q=80" alt="A laptop and notepad on a desk" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<section class="no-border">
-  <div class="wrap">
-    <div class="rate-table">
-      <div class="rate-cell" data-aos="fade-up">
-        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <h4>Reading</h4>
-        <div class="grades">Grades K–9</div>
-        <div class="desc">Comprehension, vocabulary, and reading stamina built at the student's own pace.</div>
-        <div class="price">$20/hr</div>
-      </div>
-      <div class="rate-cell" data-aos="fade-up" data-aos-delay="90">
-        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <h4>Math</h4>
-        <div class="grades">Grades K–9, incl. level-skip prep</div>
-        <div class="desc">Core math skills plus preparation for students aiming to test out of a course level.</div>
-        <div class="price">$20/hr</div>
-        <a class="cell-link" href="accelerating-math.html">How level-skipping works →</a>
-        <a class="cell-link" href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener" style="margin-top:4px;">Try a free CBE diagnostic →</a>
-      </div>
-      <div class="rate-cell" data-aos="fade-up" data-aos-delay="180">
-        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <h4>AP Classes</h4>
-        <div class="grades">Grades 6–9 · Physics, Biology, and other AP coursework</div>
-        <div class="desc">Support for AP-level material, from problem sets to exam-style practice.</div>
-        <div class="price">$30/hr</div>
-      </div>
-      <div class="rate-cell" data-aos="fade-up" data-aos-delay="270">
-        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <h4>SAT / ACT Prep</h4>
-        <div class="grades">Grades 8–9</div>
-        <div class="desc">Test mechanics, pacing, and section-specific strategy from tutors who've taken these tests recently.</div>
-        <div class="price">$30/hr</div>
-        <a class="cell-link" href="sat-act.html">See the test-prep roadmap →</a>
-      </div>
-    </div>
-    <p style="margin-top:8px;font-size:0.82rem;color:var(--ink-soft);">Rate note for review: confirm these hourly rates are still current before publishing.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow"><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Not sure where to start?</div>
-      <h2>Email us your student's grade and subject, and we'll point you the right direction.</h2>
-    </div>
-    <a class="btn-primary" href="index.html#booking">Book a free 30-min call →</a>
-  </div>
-</section>
-
+<section class="page-hero"><canvas class="flicker" data-color="10,31,60" aria-hidden="true"></canvas><div class="blob b1"></div><div class="blob b2"></div><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a> / Subjects &amp; rates</div>
+  <span class="tag">What we cover</span>
+  <h1 style="margin-top:22px">Subjects, grade levels, and rates.</h1>
+  <p class="sub">One team, four subjects — from foundational reading and math through AP coursework and SAT/ACT prep.</p>
+</div></section>
+<section><div class="wrap"><div class="rates"><article class="rate rv" style="transition-delay:0ms"><div class="rate-top"><div><h3>Reading</h3><div class="grades">Grades K–9</div></div><div class="price">$20<small>/hr</small></div></div><p>Comprehension, vocabulary, and reading stamina built at the student's own pace.</p></article><article class="rate rv feat" style="transition-delay:70ms"><div class="rate-top"><div><h3>Math</h3><div class="grades">Grades K–9, incl. level-skip prep</div></div><div class="price">$20<small>/hr</small></div></div><p>Core math skills plus preparation for students aiming to test out of a course level.</p><div class="links"><a class="text-link" href="accelerating-math.html">How level-skipping works</a><a class="text-link" href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener">Try a free CBE diagnostic</a></div></article><article class="rate rv" style="transition-delay:140ms"><div class="rate-top"><div><h3>AP Classes</h3><div class="grades">Grades 6–9 · Physics, Biology, and other AP coursework</div></div><div class="price">$30<small>/hr</small></div></div><p>Support for AP-level material, from problem sets to exam-style practice.</p></article><article class="rate rv" style="transition-delay:210ms"><div class="rate-top"><div><h3>SAT / ACT Prep</h3><div class="grades">Grades 8–9</div></div><div class="price">$30<small>/hr</small></div></div><p>Test mechanics, pacing, and section-specific strategy from tutors who've taken these tests recently.</p><div class="links"><a class="text-link" href="sat-act.html">See the test-prep roadmap</a></div></article></div>
+<p class="note rv">Rate note for review: confirm these hourly rates are still current before publishing.</p></div></section>
+<section class="cta"><canvas class="flicker" data-color="10,31,60" aria-hidden="true"></canvas><div class="blob b1"></div><div class="blob b2"></div><div class="wrap"><div class="cta-box rv">
+  <div><h2>Not sure where to start?</h2><p>Email us your student's grade and subject, and we'll point you the right direction.</p></div>
+  <div><a class="btn btn-navy" href="index.html#booking">Book a free 30-min call</a></div>
+</div></div></section>
 <footer>
   <div class="wrap">
-    <div>© 2026 Vanguard Tutoring</div>
-    <div class="foot-links">
-      <a href="mailto:isiddharth.prasad@gmail.com">isiddharth.prasad@gmail.com</a>
-      <a href="https://instagram.com/vanguardtutoring" target="_blank" rel="noopener">Instagram</a>
+    <div class="foot-top">
+      <a class="brand" href="index.html" style="color:#fff"><span class="brand-mark"><svg class="chev"><use href="#chev"/></svg></span>Vanguard Tutoring</a>
+      <nav aria-label="Footer"><a href="subjects.html">Subjects &amp; rates</a><a href="sat-act.html">SAT/ACT prep</a><a href="accelerating-math.html">Accelerating math</a><a href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener">Free CBE diagnostic</a><a href="https://instagram.com/vanguardtutoring" target="_blank" rel="noopener">Instagram</a></nav>
     </div>
+    <div class="foot-bottom"><span>© 2026 Vanguard Tutoring · Frisco, TX</span><a href="mailto:isiddharth.prasad@gmail.com">isiddharth.prasad@gmail.com</a></div>
   </div>
 </footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
 <script>
-  AOS.init({
-    duration: 650,
-    easing: 'ease-out',
-    once: true,
-    offset: 60,
-    disable: function () {
-      return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* Floating math, science and reading snippets behind the white sections.
+   Each snippet gets its own grid cell and only drifts inside it, so none overlap or get cut off. */
+(()=>{
+  const MATH=['x² + 5x + 6 = 0','a² + b² = c²','y = mx + b','f(x) = 3x − 7','A = πr²','(x − 2)² = 25','√144 = 12','sin²θ + cos²θ = 1','d/dx x³ = 3x²','log₂ 8 = 3','2x + 3y = 12','m = Δy / Δx','∫ 2x dx = x² + C','3⁴ × 3² = 3⁶','|x − 3| = 5','A = ½bh'];
+  const SCI=['F = ma','E = mc²','H₂O','PV = nRT','v = d / t','KE = ½mv²','DNA → RNA → protein','pH = −log[H⁺]','6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂','NaCl','p = mv','V = IR'];
+  const READ=['main idea','however, therefore','context clues','simile vs. metaphor','claim → evidence','; joins two sentences','the author suggests…','tone: hopeful','subject–verb agreement','In other words,','theme','For example,'];
+  const POOL=[...MATH.map(t=>[t,'m']),...SCI.map(t=>[t,'s']),...READ.map(t=>[t,'r'])];
+  const skip=['hero','cta','cbe','tutors','page-hero','stats'];
+  const rnd=(a,b)=>a+Math.random()*(b-a);
+  const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const OBST='h1,h2,h3,h4,p,li,blockquote,cite,.eyebrow,.btn,.cell,.signs,.callout,.tutor,.quiz-card,.chart-card,.lcard,.step,details,.rate,.road-item,.list-card,.fit,.note,.options,.answer';
+  const hit=(a,b)=>a[0]<b[2]&&b[0]<a[2]&&a[1]<b[3]&&b[1]<a[3];
+  const build=sec=>{
+    let box=sec.querySelector(':scope > .eqs'); if(box) box.remove();
+    box=document.createElement('div');box.className='eqs';box.setAttribute('aria-hidden','true');sec.prepend(box);
+    const S=sec.getBoundingClientRect(),W=S.width,H=S.height; if(!W||!H) return;
+    const obs=[...sec.querySelectorAll(OBST)].filter(e=>!e.closest('.eqs')).map(e=>{const r=e.getBoundingClientRect();return [r.left-S.left-14,r.top-S.top-14,r.right-S.left+14,r.bottom-S.top+14]});
+    const placed=[]; const items=shuffle(POOL.slice()); let k=0;
+    const step=W<620?60:80, tries=[];
+    for(let y=12;y<H-30;y+=step/2)for(let x=8;x<W-40;x+=step)tries.push([x+rnd(-10,10),y+rnd(-6,6)]);
+    shuffle(tries);
+    for(const [x0,y0] of tries){
+      if(placed.length>=Math.max(4,Math.round(W*H/90000)))break;
+      const [txt,kind]=items[k%items.length];
+      const s=document.createElement('span');s.className='eq eq-'+kind;s.textContent=txt;
+      const fs=W<620?rnd(16,22):rnd(20,30);s.style.fontSize=fs+'px';s.style.left='0';s.style.top='0';box.appendChild(s);
+      const w=s.offsetWidth,h=s.offsetHeight,dx=rnd(18,40),dy=rnd(12,26);
+      const bb=[x0-dx-6,y0-dy-6,x0+w+dx+6,y0+h+dy+6];
+      if(bb[0]<0||bb[1]<0||bb[2]>W||bb[3]>H||obs.some(o=>hit(bb,o))||placed.some(o=>hit(bb,o))){s.remove();continue}
+      placed.push(bb);k++;
+      s.style.left=x0+'px';s.style.top=y0+'px';
+      s.style.setProperty('--dx',(Math.random()<.5?-dx:dx)+'px');s.style.setProperty('--dy',(Math.random()<.5?-dy:dy)+'px');s.style.setProperty('--r',rnd(-6,6)+'deg');
+      s.style.animationDuration=rnd(4.5,7.5)+'s';s.style.animationDelay='-'+rnd(0,7)+'s';
+      if(still)s.style.animation='none';
     }
-  });
+  };
+  const secs=[...document.querySelectorAll('body > section')].filter(sec=>!skip.some(k=>sec.classList.contains(k)));
+  secs.forEach(sec=>{sec.classList.add('has-eqs');build(sec)});
+  let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(()=>secs.forEach(build),250)});
+  document.fonts&&document.fonts.ready.then(()=>setTimeout(()=>secs.forEach(build),300));
+})();
+
+/* Flickering grid background, vanilla port of Magic UI's FlickeringGrid (MIT, magicui.design) */
+document.querySelectorAll('canvas.flicker').forEach(cv=>{
+  const ctx=cv.getContext('2d'); if(!ctx) return;
+  const rgb=cv.dataset.color||'10,31,60', size=4, gap=7, maxO=.22, chance=.25;
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let cols=0, rows=0, sq=null, dpr=1, last=0, vis=false;
+  const setup=()=>{const r=cv.parentElement.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);cv.width=r.width*dpr;cv.height=r.height*dpr;cols=Math.ceil(r.width/(size+gap));rows=Math.ceil(r.height/(size+gap));sq=new Float32Array(cols*rows);for(let i=0;i<sq.length;i++)sq[i]=Math.random()*maxO;draw()};
+  const draw=()=>{ctx.clearRect(0,0,cv.width,cv.height);for(let i=0;i<cols;i++)for(let j=0;j<rows;j++){ctx.fillStyle='rgba('+rgb+','+sq[i*rows+j]+')';ctx.fillRect(i*(size+gap)*dpr,j*(size+gap)*dpr,size*dpr,size*dpr)}};
+  const tick=t=>{if(!vis)return;const dt=Math.min((t-last)/1000,.1);last=t;for(let i=0;i<sq.length;i++)if(Math.random()<chance*dt)sq[i]=Math.random()*maxO;draw();requestAnimationFrame(tick)};
+  new ResizeObserver(setup).observe(cv.parentElement);
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!still){last=performance.now();requestAnimationFrame(tick)}}).observe(cv);
+});
+
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));}
 </script>
 </body>
 </html>

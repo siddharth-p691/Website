@@ -22,9 +22,8 @@
 <meta name="theme-color" content="#0F2A4A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,126 +45,100 @@
 </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="chev" viewBox="0 0 24 24" fill="none"><path d="M3 4.5L11 12L3 19.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 4.5L20 12L12 19.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<header class="nav" id="nav"><div class="nav-inner">
+  <a class="brand" href="index.html"><span class="brand-mark"><svg class="chev"><use href="#chev"/></svg></span>Vanguard Tutoring</a>
+  <nav class="navlinks" aria-label="Main"><a href="subjects.html">Subjects &amp; rates</a><a href="sat-act.html" aria-current="page">SAT/ACT prep</a><a href="accelerating-math.html">Accelerating math</a><a href="index.html#tutors">Tutors</a></nav>
+  <a class="nav-pill" href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener">Free CBE diagnostic</a>
+  <a class="nav-cta" href="index.html#booking">Book a free call</a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span></button>
+</div></header>
 
-<header>
-  <nav class="wrap">
-    <a class="brand" href="index.html">
-      <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      Vanguard Tutoring
-    </a>
-    <div class="navlinks">
-      <a href="subjects.html">Subjects</a>
-      <a href="sat-act.html" class="active">SAT/ACT Prep</a>
-      <a href="accelerating-math.html">Accelerating Math</a>
-      <a href="index.html#tutors">Tutors</a>
-    </div>
-    <a class="nav-highlight" href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener"><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Free CBE Diagnostic</a>
-    <a class="nav-cta" href="index.html#booking">Book a session</a>
-  </nav>
-</header>
-
-<section class="page-hero no-border">
-  <div class="wrap">
-    <div class="breadcrumb" data-aos="fade-up"><a href="index.html">Home</a> / SAT/ACT Prep</div>
-    <div class="eyebrow" data-aos="fade-up"><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Free roadmap</div>
-    <h1 data-aos="fade-up" data-aos-delay="80">A roadmap for starting test prep in 9th grade.</h1>
-    <p class="sub" data-aos="fade-up" data-aos-delay="160">Spread across four years, not crammed into one.</p>
-  </div>
-</section>
-
-<section class="no-border tight">
-  <div class="wrap">
-    <div class="illustration-band" data-aos="fade-up">
-      <svg viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a four-step path rising from 9th to 12th grade">
-        <polyline points="80,180 260,150 440,95 620,50" fill="none" stroke="#4E8FC4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
-        <circle cx="80" cy="180" r="10" fill="#0F2A4A" stroke="#4E8FC4" stroke-width="3"/>
-        <circle cx="260" cy="150" r="10" fill="#0F2A4A" stroke="#4E8FC4" stroke-width="3"/>
-        <circle cx="440" cy="95" r="10" fill="#0F2A4A" stroke="#4E8FC4" stroke-width="3"/>
-        <circle cx="620" cy="50" r="12" fill="#D6A24E"/>
-        <text x="80" y="210" font-family="Inter, sans-serif" font-size="13" fill="#C7D6E5" text-anchor="middle">9th</text>
-        <text x="260" y="210" font-family="Inter, sans-serif" font-size="13" fill="#C7D6E5" text-anchor="middle">10th</text>
-        <text x="440" y="210" font-family="Inter, sans-serif" font-size="13" fill="#C7D6E5" text-anchor="middle">11th</text>
-        <text x="620" y="210" font-family="Inter, sans-serif" font-size="13" fill="#C7D6E5" text-anchor="middle">12th</text>
-        <path d="M2 4 L14 12 L2 20" stroke="#4E8FC4" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(636,36) scale(1.3)"/>
-        <path d="M11 4 L23 12 L11 20" stroke="#ffffff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(636,36) scale(1.3)"/>
-      </svg>
-    </div>
-  </div>
-</section>
-
-<section class="no-border tight">
-  <div class="wrap">
-    <p style="font-size:1.08rem;line-height:1.7;color:var(--ink-soft);max-width:680px;">The goal isn't four straight years of test prep. It's spreading the same total effort across four years instead of cramming it into six stressful months of junior year. Here's how that actually breaks down, grade by grade.</p>
-  </div>
-</section>
-
-<section class="no-border">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>The four-year outline</h2>
-    </div>
-    <div class="roadmap">
-      <div class="roadmap-item" data-aos="fade-right">
-        <div class="roadmap-label">9th grade</div>
-        <h4>Foundation, not tests yet</h4>
-        <p>Build strong study habits and close any gaps in core math and reading skills. A baseline practice test is useful here just to see a starting point, not to prepare intensely.</p>
-      </div>
-      <div class="roadmap-item" data-aos="fade-right" data-aos-delay="80">
-        <div class="roadmap-label">10th grade</div>
-        <h4>The PSAT as a dry run</h4>
-        <p>Take the PSAT for practice and early exposure to the format. Start light, consistent test-skill practice alongside regular coursework — no cramming yet.</p>
-      </div>
-      <div class="roadmap-item" data-aos="fade-right" data-aos-delay="160">
-        <div class="roadmap-label">11th grade</div>
-        <h4>The year that counts most</h4>
-        <p>This is typically when the PSAT counts toward National Merit consideration, and when most students take the SAT or ACT for the first time, often more than once. AP exams for junior-year courses land here too. This is the year the earlier groundwork pays off.</p>
-      </div>
-      <div class="roadmap-item" data-aos="fade-right" data-aos-delay="240">
-        <div class="roadmap-label">12th grade</div>
-        <h4>Polish and apply</h4>
-        <p>Any final retakes, application-specific requirements, and using senior year for applications rather than starting test prep from zero.</p>
-      </div>
-    </div>
-    <div class="callout" style="margin-top:44px;max-width:680px;" data-aos="fade-up">
-      <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <p>The goal isn't to do more work overall — it's to make sure no single year has to carry all of it.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow"><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Where Vanguard fits in</div>
-      <h2>SAT/ACT prep, grades 8–9.</h2>
-      <p class="dek">Our SAT/ACT sessions focus on test mechanics, pacing, and section-specific strategy — taught by tutors who took these tests recently and know what actually shows up on them.</p>
-    </div>
-    <a class="btn-primary" href="index.html#booking">Book a free 30-min call →</a>
-    <a class="btn-secondary" href="subjects.html" style="margin-left:16px;">See all subjects &amp; rates</a>
-  </div>
-</section>
-
+<section class="page-hero"><canvas class="flicker" data-color="10,31,60" aria-hidden="true"></canvas><div class="blob b1"></div><div class="blob b2"></div><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a> / SAT/ACT prep</div>
+  <span class="tag">Free roadmap</span>
+  <h1 style="margin-top:22px">A roadmap for starting test prep in 9th grade.</h1>
+  <p class="sub">Spread across four years, not crammed into one.</p>
+</div></section>
+<section><div class="wrap">
+  <div class="head rv"><div class="eyebrow">The four-year outline</div><h2>Same total effort. Less stress.</h2>
+  <p class="dek">The goal isn't four straight years of test prep. It's spreading the same total effort across four years instead of cramming it into six stressful months of junior year. Here's how that actually breaks down, grade by grade.</p></div>
+  <div class="road"><div class="road-item rv"><div class="yr">9th<small>grade</small></div><div><h4>Foundation, not tests yet</h4><p>Build strong study habits and close any gaps in core math and reading skills. A baseline practice test is useful here just to see a starting point, not to prepare intensely.</p></div></div><div class="road-item rv"><div class="yr">10th<small>grade</small></div><div><h4>The PSAT as a dry run</h4><p>Take the PSAT for practice and early exposure to the format. Start light, consistent test-skill practice alongside regular coursework — no cramming yet.</p></div></div><div class="road-item rv key"><div class="yr">11th<small>grade</small></div><div><h4>The year that counts most</h4><p>This is typically when the PSAT counts toward National Merit consideration, and when most students take the SAT or ACT for the first time, often more than once. AP exams for junior-year courses land here too. This is the year the earlier groundwork pays off.</p></div></div><div class="road-item rv"><div class="yr">12th<small>grade</small></div><div><h4>Polish and apply</h4><p>Any final retakes, application-specific requirements, and using senior year for applications rather than starting test prep from zero.</p></div></div></div>
+  <p class="note rv">The goal isn't to do more work overall — it's to make sure no single year has to carry all of it.</p>
+</div></section>
+<section><div class="wrap"><div class="fit rv">
+  <div><div class="eyebrow">Where Vanguard fits in</div><h2 style="font-size:clamp(2rem,4vw,3rem)">SAT/ACT prep, grades 8–9.</h2><p class="dek">Our SAT/ACT sessions focus on test mechanics, pacing, and section-specific strategy — taught by tutors who took these tests recently and know what actually shows up on them.</p></div>
+  <div class="actions"><a class="btn btn-navy" href="index.html#booking">Book a free 30-min call</a><a class="btn btn-line" href="subjects.html">See all subjects &amp; rates</a></div>
+</div></div></section>
 <footer>
   <div class="wrap">
-    <div>© 2026 Vanguard Tutoring</div>
-    <div class="foot-links">
-      <a href="mailto:isiddharth.prasad@gmail.com">isiddharth.prasad@gmail.com</a>
-      <a href="https://instagram.com/vanguardtutoring" target="_blank" rel="noopener">Instagram</a>
+    <div class="foot-top">
+      <a class="brand" href="index.html" style="color:#fff"><span class="brand-mark"><svg class="chev"><use href="#chev"/></svg></span>Vanguard Tutoring</a>
+      <nav aria-label="Footer"><a href="subjects.html">Subjects &amp; rates</a><a href="sat-act.html">SAT/ACT prep</a><a href="accelerating-math.html">Accelerating math</a><a href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener">Free CBE diagnostic</a><a href="https://instagram.com/vanguardtutoring" target="_blank" rel="noopener">Instagram</a></nav>
     </div>
+    <div class="foot-bottom"><span>© 2026 Vanguard Tutoring · Frisco, TX</span><a href="mailto:isiddharth.prasad@gmail.com">isiddharth.prasad@gmail.com</a></div>
   </div>
 </footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
 <script>
-  AOS.init({
-    duration: 650,
-    easing: 'ease-out',
-    once: true,
-    offset: 60,
-    disable: function () {
-      return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* Floating math, science and reading snippets behind the white sections.
+   Each snippet gets its own grid cell and only drifts inside it, so none overlap or get cut off. */
+(()=>{
+  const MATH=['x² + 5x + 6 = 0','a² + b² = c²','y = mx + b','f(x) = 3x − 7','A = πr²','(x − 2)² = 25','√144 = 12','sin²θ + cos²θ = 1','d/dx x³ = 3x²','log₂ 8 = 3','2x + 3y = 12','m = Δy / Δx','∫ 2x dx = x² + C','3⁴ × 3² = 3⁶','|x − 3| = 5','A = ½bh'];
+  const SCI=['F = ma','E = mc²','H₂O','PV = nRT','v = d / t','KE = ½mv²','DNA → RNA → protein','pH = −log[H⁺]','6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂','NaCl','p = mv','V = IR'];
+  const READ=['main idea','however, therefore','context clues','simile vs. metaphor','claim → evidence','; joins two sentences','the author suggests…','tone: hopeful','subject–verb agreement','In other words,','theme','For example,'];
+  const POOL=[...MATH.map(t=>[t,'m']),...SCI.map(t=>[t,'s']),...READ.map(t=>[t,'r'])];
+  const skip=['hero','cta','cbe','tutors','page-hero','stats'];
+  const rnd=(a,b)=>a+Math.random()*(b-a);
+  const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const OBST='h1,h2,h3,h4,p,li,blockquote,cite,.eyebrow,.btn,.cell,.signs,.callout,.tutor,.quiz-card,.chart-card,.lcard,.step,details,.rate,.road-item,.list-card,.fit,.note,.options,.answer';
+  const hit=(a,b)=>a[0]<b[2]&&b[0]<a[2]&&a[1]<b[3]&&b[1]<a[3];
+  const build=sec=>{
+    let box=sec.querySelector(':scope > .eqs'); if(box) box.remove();
+    box=document.createElement('div');box.className='eqs';box.setAttribute('aria-hidden','true');sec.prepend(box);
+    const S=sec.getBoundingClientRect(),W=S.width,H=S.height; if(!W||!H) return;
+    const obs=[...sec.querySelectorAll(OBST)].filter(e=>!e.closest('.eqs')).map(e=>{const r=e.getBoundingClientRect();return [r.left-S.left-14,r.top-S.top-14,r.right-S.left+14,r.bottom-S.top+14]});
+    const placed=[]; const items=shuffle(POOL.slice()); let k=0;
+    const step=W<620?60:80, tries=[];
+    for(let y=12;y<H-30;y+=step/2)for(let x=8;x<W-40;x+=step)tries.push([x+rnd(-10,10),y+rnd(-6,6)]);
+    shuffle(tries);
+    for(const [x0,y0] of tries){
+      if(placed.length>=Math.max(4,Math.round(W*H/90000)))break;
+      const [txt,kind]=items[k%items.length];
+      const s=document.createElement('span');s.className='eq eq-'+kind;s.textContent=txt;
+      const fs=W<620?rnd(16,22):rnd(20,30);s.style.fontSize=fs+'px';s.style.left='0';s.style.top='0';box.appendChild(s);
+      const w=s.offsetWidth,h=s.offsetHeight,dx=rnd(18,40),dy=rnd(12,26);
+      const bb=[x0-dx-6,y0-dy-6,x0+w+dx+6,y0+h+dy+6];
+      if(bb[0]<0||bb[1]<0||bb[2]>W||bb[3]>H||obs.some(o=>hit(bb,o))||placed.some(o=>hit(bb,o))){s.remove();continue}
+      placed.push(bb);k++;
+      s.style.left=x0+'px';s.style.top=y0+'px';
+      s.style.setProperty('--dx',(Math.random()<.5?-dx:dx)+'px');s.style.setProperty('--dy',(Math.random()<.5?-dy:dy)+'px');s.style.setProperty('--r',rnd(-6,6)+'deg');
+      s.style.animationDuration=rnd(4.5,7.5)+'s';s.style.animationDelay='-'+rnd(0,7)+'s';
+      if(still)s.style.animation='none';
     }
-  });
+  };
+  const secs=[...document.querySelectorAll('body > section')].filter(sec=>!skip.some(k=>sec.classList.contains(k)));
+  secs.forEach(sec=>{sec.classList.add('has-eqs');build(sec)});
+  let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(()=>secs.forEach(build),250)});
+  document.fonts&&document.fonts.ready.then(()=>setTimeout(()=>secs.forEach(build),300));
+})();
+
+/* Flickering grid background, vanilla port of Magic UI's FlickeringGrid (MIT, magicui.design) */
+document.querySelectorAll('canvas.flicker').forEach(cv=>{
+  const ctx=cv.getContext('2d'); if(!ctx) return;
+  const rgb=cv.dataset.color||'10,31,60', size=4, gap=7, maxO=.22, chance=.25;
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let cols=0, rows=0, sq=null, dpr=1, last=0, vis=false;
+  const setup=()=>{const r=cv.parentElement.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);cv.width=r.width*dpr;cv.height=r.height*dpr;cols=Math.ceil(r.width/(size+gap));rows=Math.ceil(r.height/(size+gap));sq=new Float32Array(cols*rows);for(let i=0;i<sq.length;i++)sq[i]=Math.random()*maxO;draw()};
+  const draw=()=>{ctx.clearRect(0,0,cv.width,cv.height);for(let i=0;i<cols;i++)for(let j=0;j<rows;j++){ctx.fillStyle='rgba('+rgb+','+sq[i*rows+j]+')';ctx.fillRect(i*(size+gap)*dpr,j*(size+gap)*dpr,size*dpr,size*dpr)}};
+  const tick=t=>{if(!vis)return;const dt=Math.min((t-last)/1000,.1);last=t;for(let i=0;i<sq.length;i++)if(Math.random()<chance*dt)sq[i]=Math.random()*maxO;draw();requestAnimationFrame(tick)};
+  new ResizeObserver(setup).observe(cv.parentElement);
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!still){last=performance.now();requestAnimationFrame(tick)}}).observe(cv);
+});
+
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));}
 </script>
 </body>
 </html>

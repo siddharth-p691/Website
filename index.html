@@ -22,9 +22,8 @@
 <meta name="theme-color" content="#0F2A4A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -67,384 +66,256 @@
 </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="chev" viewBox="0 0 24 24" fill="none"><path d="M3 4.5L11 12L3 19.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 4.5L20 12L12 19.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<header class="nav" id="nav"><div class="nav-inner">
+  <a class="brand" href="index.html"><span class="brand-mark"><svg class="chev"><use href="#chev"/></svg></span>Vanguard Tutoring</a>
+  <nav class="navlinks" aria-label="Main"><a href="subjects.html">Subjects &amp; rates</a><a href="sat-act.html">SAT/ACT prep</a><a href="accelerating-math.html">Accelerating math</a><a href="index.html#tutors">Tutors</a></nav>
+  <a class="nav-pill" href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener">Free CBE diagnostic</a>
+  <a class="nav-cta" href="index.html#booking">Book a free call</a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span></button>
+</div></header>
 
-<header>
-  <nav class="wrap">
-    <div class="brand">
-      <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      Vanguard Tutoring
+<section class="hero"><canvas class="flicker" data-color="10,31,60" aria-hidden="true"></canvas><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker">Tutoring · K–9th grade · Frisco, TX</div>
+      <h1>Accelerate your child's learning.</h1>
+      <p class="sub">Gain access to the skills that let students thrive in high school — taught by tutors who've already done it themselves.</p>
+      <div class="hero-actions">
+        <a class="btn btn-navy" href="#booking">Book a free 30-min call</a>
+        <a class="btn btn-line" href="subjects.html">See subjects &amp; rates</a>
+      </div>
     </div>
-    <div class="navlinks">
-      <a href="subjects.html">Subjects</a>
-      <a href="sat-act.html">SAT/ACT Prep</a>
-      <a href="accelerating-math.html">Accelerating Math</a>
-      <a href="#tutors">Tutors</a>
+    <div class="hero-panel">
+      <div class="pcard">
+        <div class="pc-top"><div class="avatar">V</div><div><div class="pc-name">Vyaas</div><div class="pc-sub">Math · Physics · Robotics · English</div></div><div class="pc-score">770<span>SAT R&amp;W</span></div></div>
+        <div class="pc-row"><span>AP Physics C</span><span>Calculus</span><span>Texas A&amp;M Engineering</span></div>
+      </div>
+      <div class="pcard">
+        <div class="pc-top"><div class="avatar alt">S</div><div><div class="pc-name">Sid</div><div class="pc-sub">Math · Physics · Biology · SAT/ACT</div></div><div class="pc-score">Top 1%<span>ACT</span></div></div>
+        <div class="pc-row"><span>Skipped 2 math levels</span><span>AP Bio 5</span><span>National Merit</span></div>
+      </div>
+      <div class="pcard dark">
+        <div class="pc-sub" style="color:#8CC8FF">New · Vanguard CBE</div>
+        <div class="pc-name" style="color:#fff;margin-top:4px">Free credit-by-exam diagnostics, grades 6–8</div>
+        <a class="pc-link" href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener">Take it in 20 minutes</a>
+      </div>
     </div>
-    <a class="nav-highlight" href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener"><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Free CBE Diagnostic</a>
-    <a class="nav-cta" href="#booking">Book a session</a>
-  </nav>
-</header>
+  </div>
+</section>
+<section class="stats"><div class="wrap stats-row">
+  <div><b>Top 1%</b><span>ACT score</span></div><div><b>770</b><span>SAT Reading &amp; Writing</span></div><div><b>5+</b><span>students tested out of a math level</span></div><div><b>K–9</b><span>grades we tutor</span></div><div><b>Free</b><span>30-minute intro call</span></div>
+</div></section>
 
-<section class="hero no-border">
+<section id="results">
   <div class="wrap">
-    <div class="eyebrow" data-aos="fade-up">
-      <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      Tutoring · K–9th grade
-    </div>
-    <h1 data-aos="fade-up" data-aos-delay="80">Accelerate your child's learning.</h1>
-    <p class="sub" data-aos="fade-up" data-aos-delay="160">Gain access to the skills that let students thrive in high school — taught by tutors who've already done it themselves.</p>
-    <div class="hero-actions" data-aos="fade-up" data-aos-delay="240">
-      <a class="btn-primary" href="#booking">Book a free 30-min call →</a>
-      <a class="btn-secondary" href="subjects.html">See subjects &amp; rates</a>
-    </div>
-    <div class="badge-row" data-aos="fade-up" data-aos-delay="300">
-      <span class="badge-chip">Top 1% ACT</span>
-      <span class="badge-chip">770 SAT Language</span>
-      <span class="badge-chip">AP Physics C</span>
-      <span class="badge-chip">Frisco, TX</span>
+    <div class="head rv"><div class="eyebrow">Results so far</div><h2>Small wins, every week. Big ones by May.</h2></div>
+    <div class="bento">
+      <div class="cell c-a rv"><div class="eyebrow" style="color:var(--sky-soft)">Credit by exam</div><div><div class="big">5+</div><p style="font-size:1.25rem;margin-top:12px">students tutored through <strong style="color:#fff">credit-by-exam to skip an entire math level.</strong></p></div></div>
+      <div class="cell c-b rv"><div class="big">+300</div><p>Helped a student raise their <strong>SAT score by 300 points</strong> across one prep cycle.</p></div>
+      <div class="cell c-c rv"><div class="big">C → A</div><p>Guided a student from a <strong>C to an A</strong> in AP Physics in a single semester.</p></div>
+      <div class="cell c-d rv"><div class="big">800</div><p>Helped a past student earn a <strong>perfect math score</strong> on the SAT.</p></div>
+      <div class="cell c-e rv"><div class="big">30 min</div><p>Every family starts with a <strong>free intro call</strong>. No cost, no obligation.</p></div>
     </div>
   </div>
 </section>
 
-<section class="no-border tight">
-  <div class="wrap">
-    <div class="photo-band photo-duotone" data-aos="fade-up">
-      <img src="https://images.unsplash.com/photo-1769794371055-54436b54577e?w=1600&auto=format&fit=crop&q=80" alt="A quiet study desk with an open notebook and laptop" loading="lazy">
-      <div class="caption">Consistent, structured sessions — not just homework help.</div>
-    </div>
-  </div>
-</section>
-
-<section id="is-tutoring-right">
+<section id="is-tutoring-right" style="padding-top:0">
   <div class="wrap split">
-    <div data-aos="fade-right">
-      <div class="eyebrow"><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Free guide</div>
+    <div class="rv">
+      <div class="eyebrow">Free guide</div>
       <h2>Is tutoring right for your child right now?</h2>
       <p class="dek">Every kid has a rough week. The real question is whether what you're seeing is a normal dip, or a gap that will keep showing up until something changes.</p>
-      <p style="color:var(--ink-soft);font-size:1rem;line-height:1.65;margin-top:20px;max-width:560px;">Tutoring is very good at closing a specific skill gap, building test confidence, teaching study systems, and catching a concept before it snowballs into the next unit. It's not a fix for a mismatched class level, an undiagnosed learning difference, or a scheduling and workload problem — those are worth ruling out first, often with a quick conversation with the teacher.</p>
-      <div class="callout" style="margin-top:28px;">
-        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <p>A simple test: if your child understands the material with you sitting next to them, but not alone, that's usually a confidence and practice gap — exactly what tutoring is built for.</p>
-      </div>
+      <p class="body-copy">Tutoring is very good at closing a specific skill gap, building test confidence, teaching study systems, and catching a concept before it snowballs into the next unit. It's not a fix for a mismatched class level, an undiagnosed learning difference, or a scheduling and workload problem — those are worth ruling out first, often with a quick conversation with the teacher.</p>
+      <div class="callout"><p>A simple test: if your child understands the material with you sitting next to them, but not alone, that's usually a confidence and practice gap — exactly what tutoring is built for.</p></div>
     </div>
-    <div data-aos="fade-left">
-      <h4 style="font-size:1rem;font-weight:600;margin-bottom:16px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:0.06em;font-family:'Inter',sans-serif;">Signs worth paying attention to</h4>
-      <ul class="check-list tight">
-        <li><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Grades in one subject have dropped over more than one grading period, not just one bad test.</li>
-        <li><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Homework that used to take 30 minutes now regularly takes 90 or more.</li>
-        <li><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Your child avoids a subject, or says "I'm just bad at it" more than they used to.</li>
-        <li><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>They can do the homework with help, but freeze on tests without it.</li>
-        <li><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>A concept from earlier in the year still hasn't clicked, and new material keeps building on it.</li>
-        <li><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Report card comments mention "capable of more" or "not completing work."</li>
-      </ul>
-      <p style="margin-top:20px;font-size:0.92rem;color:var(--ink-soft);">If three or more of these are true, it's worth a conversation. <a href="#booking" style="color:var(--sky);font-weight:600;">Book a free call →</a></p>
+    <div class="signs rv">
+      <h4>Signs worth paying attention to</h4>
+      <ol><li><span>Grades in one subject have dropped over more than one grading period, not just one bad test.</span></li><li><span>Homework that used to take 30 minutes now regularly takes 90 or more.</span></li><li><span>Your child avoids a subject, or says "I'm just bad at it" more than they used to.</span></li><li><span>They can do the homework with help, but freeze on tests without it.</span></li><li><span>A concept from earlier in the year still hasn't clicked, and new material keeps building on it.</span></li><li><span>Report card comments mention "capable of more" or "not completing work."</span></li></ol>
+      <p class="foot">If three or more of these are true, it's worth a conversation. <a href="#booking">Book a free call</a></p>
     </div>
   </div>
 </section>
 
-<section id="tutors">
+<section id="tutors" class="tutors">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow"><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Meet your tutors</div>
-      <h2>Two students who've already been where yours is headed.</h2>
-    </div>
+    <div class="head rv"><div class="eyebrow">Meet your tutors</div><h2>Two students who've already been where yours is headed.</h2></div>
     <div class="tutor-grid">
-      <div class="tutor-card" data-aos="fade-up">
-        <h3>Sid</h3>
-        <div class="tutor-subjects">Math · Physics · Biology · SAT/ACT</div>
-        <ul>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Skipped 2 math levels</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Helped 5 other students do the same</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Self-tutored for the ACT, scoring in the top 99th percentile</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Scored a 5 on AP Biology</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Ranked in the top 5–10% of his graduating class</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Commended for National Merit</li>
-        </ul>
-      </div>
-      <div class="tutor-card" data-aos="fade-up" data-aos-delay="120">
-        <h3>Vyaas</h3>
-        <div class="tutor-subjects">Math · Physics · Robotics · English</div>
-        <ul>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Competed in a global robotics competition</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Scored 770 out of 800 on the Language section of the SAT</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Proficient in math through Calculus</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Completed AP Physics and AP Physics C</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Accepted into Texas A&amp;M's Engineering program</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Ranked in the top 5–10% of his graduating class</li>
-          <li><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Commended for National Merit</li>
-        </ul>
-      </div>
+      <article class="tutor rv">
+        <div class="tutor-top"><div class="avatar">S</div><div><h3>Sid</h3><div class="chips"><span class="chip">Math</span><span class="chip">Physics</span><span class="chip">Biology</span><span class="chip">SAT/ACT</span></div></div></div>
+        <ul class="creds"><li><span>Skipped 2 math levels</span></li><li><span>Helped 5 other students do the same</span></li><li><span>Self-tutored for the ACT, scoring in the top 99th percentile</span></li><li><span>Scored a 5 on AP Biology</span></li><li><span>Ranked in the top 5–10% of his graduating class</span></li><li><span>Commended for National Merit</span></li></ul>
+      </article>
+      <article class="tutor rv" style="transition-delay:100ms">
+        <div class="tutor-top"><div class="avatar">V</div><div><h3>Vyaas</h3><div class="chips"><span class="chip">Math</span><span class="chip">Physics</span><span class="chip">Robotics</span><span class="chip">English</span></div></div></div>
+        <ul class="creds"><li><span>Competed in a global robotics competition</span></li><li><span>Scored 770 out of 800 on the Language section of the SAT</span></li><li><span>Proficient in math through Calculus</span></li><li><span>Completed AP Physics and AP Physics C</span></li><li><span>Accepted into Texas A&amp;M's Engineering program</span></li><li><span>Ranked in the top 5–10% of his graduating class</span></li><li><span>Commended for National Merit</span></li></ul>
+      </article>
     </div>
+  </div>
+</section>
+
+<section id="cbe" class="cbe"><canvas class="flicker" data-color="124,192,255" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="head rv" style="margin-bottom:0"><span class="tag">New · Vanguard CBE</span>
+      <h2 style="margin-top:22px">Free credit-by-exam diagnostics for grades 6–8.</h2>
+      <p class="dek">Curious whether your child could test out of a math level? Take a free, 20-minute diagnostic to see exactly where they stand — no booking required. If gaps show up, an optional self-paced course walks through them step by step.</p></div>
+    <div class="grade-grid"><a class="grade rv" href="https://helpful-peony-343f73.netlify.app/grade6-diagnostic" target="_blank" rel="noopener" style="transition-delay:0ms">
+  <div class="g"><small>Grade</small>6</div><p>Free diagnostic, then an optional full self-paced course if gaps show up.</p><span class="text-link" style="color:var(--sky-soft)">Start free diagnostic</span></a><a class="grade rv" href="https://helpful-peony-343f73.netlify.app/grade7-diagnostic" target="_blank" rel="noopener" style="transition-delay:80ms">
+  <div class="g"><small>Grade</small>7</div><p>Free diagnostic, then an optional full self-paced course if gaps show up.</p><span class="text-link" style="color:var(--sky-soft)">Start free diagnostic</span></a><a class="grade rv" href="https://helpful-peony-343f73.netlify.app/grade8-diagnostic" target="_blank" rel="noopener" style="transition-delay:160ms">
+  <div class="g"><small>Grade</small>8</div><p>Free diagnostic, then an optional full self-paced course if gaps show up.</p><span class="text-link" style="color:var(--sky-soft)">Start free diagnostic</span></a></div>
+    <div class="cbe-foot"><a href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener">See all grades &amp; course options</a><a href="accelerating-math.html">Not sure if your district even allows this?</a></div>
+    <p class="fine">Vanguard CBE is an independent self-paced study tool and is not affiliated with, endorsed by, or administered by UT Austin, Texas Tech, the Texas Education Agency, or any school district. It's built to complement — not replace — your district's official credit-by-exam process.</p>
   </div>
 </section>
 
 <section id="quiz">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow"><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Before you book</div>
-      <h2>Not sure where to start?</h2>
-    </div>
-    <div class="quiz-card" data-aos="fade-up">
+  <div class="wrap quiz">
+    <div class="rv"><div class="eyebrow">Before you book</div><h2>Not sure where to start?</h2><p class="dek">Tap whatever fits best. Every answer leads to the same next step — a free 30-minute call to figure out if we're the right fit.</p></div>
+    <div class="quiz-card rv">
       <h3>What's going on with your student right now?</h3>
-      <p class="lead">Tap whatever fits best. Every answer leads to the same next step — a free 30-minute call to figure out if we're the right fit.</p>
-      <div class="quiz-options">
-        <button class="quiz-option" data-response="Reading and math confidence for younger grades is exactly where our K–9th grade sessions start.">Building core confidence</button>
-        <button class="quiz-option" data-response="A specific skill gap that keeps resurfacing is exactly what tutoring is built to close.">Catching up on a gap</button>
-        <button class="quiz-option" data-response="Getting ahead — including credit-by-exam and skipping a level — is worth exploring. Our Accelerating Math guide covers exactly this.">Getting ahead of grade level</button>
-        <button class="quiz-option" data-response="SAT/ACT prep — test mechanics, pacing, and section strategy for grades 8–9.">SAT/ACT prep</button>
-      </div>
-      <div class="quiz-response" id="quizResponse">
-        <p id="quizResponseText"></p>
-        <a class="btn-primary" href="#booking">Book a free 30-min call →</a>
-      </div>
+      <div class="options"><button class="opt" data-response="Reading and math confidence for younger grades is exactly where our K–9th grade sessions start.">Building core confidence</button><button class="opt" data-response="A specific skill gap that keeps resurfacing is exactly what tutoring is built to close.">Catching up on a gap</button><button class="opt" data-response="Getting ahead — including credit-by-exam and skipping a level — is worth exploring. Our Accelerating Math guide covers exactly this.">Getting ahead of grade level</button><button class="opt" data-response="SAT/ACT prep — test mechanics, pacing, and section strategy for grades 8–9.">SAT/ACT prep</button></div>
+      <div class="answer" id="answer" aria-live="polite"><p id="answerText"></p><a class="btn btn-navy" href="#booking">Book a free 30-min call</a></div>
     </div>
   </div>
 </section>
 
-<section id="progress">
+<section id="progress" style="padding-top:0">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow"><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>The point of all this</div>
-      <h2>Real progress looks gradual, then obvious.</h2>
-      <p class="dek">A year of small, compounding wins looks like nothing in October and everything in May. Here's the shape of it.</p>
-    </div>
-    <div class="chart-card" data-aos="fade-up">
-      <svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="progressFill" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#4E8FC4" stop-opacity="0.28"/>
-            <stop offset="100%" stop-color="#4E8FC4" stop-opacity="0"/>
-          </linearGradient>
-        </defs>
-        <line x1="40" y1="210" x2="560" y2="210" stroke="#DCE2E8" stroke-width="1"/>
-        <polygon points="40,190 105,182 170,170 235,150 300,155 365,120 430,95 495,70 560,45 560,210 40,210" fill="url(#progressFill)"/>
-        <polyline points="40,190 105,182 170,170 235,150 300,155 365,120 430,95 495,70 560,45" fill="none" stroke="#4E8FC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="40" cy="190" r="4" fill="#fff" stroke="#4E8FC4" stroke-width="2"/>
-        <circle cx="105" cy="182" r="4" fill="#fff" stroke="#4E8FC4" stroke-width="2"/>
-        <circle cx="170" cy="170" r="4" fill="#fff" stroke="#4E8FC4" stroke-width="2"/>
-        <circle cx="235" cy="150" r="4" fill="#fff" stroke="#4E8FC4" stroke-width="2"/>
-        <circle cx="300" cy="155" r="4" fill="#fff" stroke="#4E8FC4" stroke-width="2"/>
-        <circle cx="365" cy="120" r="4" fill="#fff" stroke="#4E8FC4" stroke-width="2"/>
-        <circle cx="430" cy="95" r="4" fill="#fff" stroke="#4E8FC4" stroke-width="2"/>
-        <circle cx="495" cy="70" r="4" fill="#fff" stroke="#4E8FC4" stroke-width="2"/>
-        <circle cx="560" cy="45" r="6" fill="#C9A24B"/>
-        <text x="40" y="228" font-family="Inter, sans-serif" font-size="11" fill="#4B5F73" text-anchor="middle">Sep</text>
-        <text x="105" y="228" font-family="Inter, sans-serif" font-size="11" fill="#4B5F73" text-anchor="middle">Oct</text>
-        <text x="170" y="228" font-family="Inter, sans-serif" font-size="11" fill="#4B5F73" text-anchor="middle">Nov</text>
-        <text x="235" y="228" font-family="Inter, sans-serif" font-size="11" fill="#4B5F73" text-anchor="middle">Dec</text>
-        <text x="300" y="228" font-family="Inter, sans-serif" font-size="11" fill="#4B5F73" text-anchor="middle">Jan</text>
-        <text x="365" y="228" font-family="Inter, sans-serif" font-size="11" fill="#4B5F73" text-anchor="middle">Feb</text>
-        <text x="430" y="228" font-family="Inter, sans-serif" font-size="11" fill="#4B5F73" text-anchor="middle">Mar</text>
-        <text x="495" y="228" font-family="Inter, sans-serif" font-size="11" fill="#4B5F73" text-anchor="middle">Apr</text>
-        <text x="560" y="228" font-family="Inter, sans-serif" font-size="11" fill="#4B5F73" text-anchor="middle">May</text>
-        <text x="45" y="204" font-family="Inter, sans-serif" font-size="11" fill="#4B5F73" text-anchor="start">Where most students start</text>
-        <text x="555" y="32" font-family="Fraunces, serif" font-size="12" font-weight="600" fill="#A9822E" text-anchor="end">Steady, consistent effort</text>
-      </svg>
-      <p class="chart-caption">Illustrative — the shape of a school year with consistent tutoring, not a guaranteed timeline.</p>
-    </div>
+    <div class="head rv"><div class="eyebrow">The point of all this</div><h2>Real progress looks gradual, then obvious.</h2><p class="dek">A year of small, compounding wins looks like nothing in October and everything in May. Here's the shape of it.</p></div>
+    <div class="chart-card rv"><svg viewBox="0 0 600 250" role="img" aria-label="Illustrative progress line rising from September to May">
+<defs><linearGradient id="pf" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3FA2FF" stop-opacity=".45"/><stop offset="100%" stop-color="#3FA2FF" stop-opacity="0"/></linearGradient></defs>
+<line x1="40" x2="560" y1="60" y2="60" stroke="rgba(255,255,255,.08)"/><line x1="40" x2="560" y1="110" y2="110" stroke="rgba(255,255,255,.08)"/><line x1="40" x2="560" y1="160" y2="160" stroke="rgba(255,255,255,.08)"/><line x1="40" x2="560" y1="210" y2="210" stroke="rgba(255,255,255,.08)"/>
+<polygon points="40,190 105,182 170,170 235,150 300,155 365,120 430,95 495,70 560,45 560,210 40,210" fill="url(#pf)"/>
+<polyline points="40,190 105,182 170,170 235,150 300,155 365,120 430,95 495,70 560,45" fill="none" stroke="#3FA2FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="40" cy="190" r="4.5" fill="#071A33" stroke="#8CC8FF" stroke-width="2"/><circle cx="105" cy="182" r="4.5" fill="#071A33" stroke="#8CC8FF" stroke-width="2"/><circle cx="170" cy="170" r="4.5" fill="#071A33" stroke="#8CC8FF" stroke-width="2"/><circle cx="235" cy="150" r="4.5" fill="#071A33" stroke="#8CC8FF" stroke-width="2"/><circle cx="300" cy="155" r="4.5" fill="#071A33" stroke="#8CC8FF" stroke-width="2"/><circle cx="365" cy="120" r="4.5" fill="#071A33" stroke="#8CC8FF" stroke-width="2"/><circle cx="430" cy="95" r="4.5" fill="#071A33" stroke="#8CC8FF" stroke-width="2"/><circle cx="495" cy="70" r="4.5" fill="#071A33" stroke="#8CC8FF" stroke-width="2"/>
+<circle cx="560" cy="45" r="9" fill="#3FA2FF"/><circle cx="560" cy="45" r="16" fill="none" stroke="#3FA2FF" stroke-opacity=".4"/>
+<text x="40" y="236" font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.55)" text-anchor="middle">Sep</text><text x="105" y="236" font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.55)" text-anchor="middle">Oct</text><text x="170" y="236" font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.55)" text-anchor="middle">Nov</text><text x="235" y="236" font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.55)" text-anchor="middle">Dec</text><text x="300" y="236" font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.55)" text-anchor="middle">Jan</text><text x="365" y="236" font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.55)" text-anchor="middle">Feb</text><text x="430" y="236" font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.55)" text-anchor="middle">Mar</text><text x="495" y="236" font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.55)" text-anchor="middle">Apr</text><text x="560" y="236" font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.55)" text-anchor="middle">May</text>
+<text x="46" y="204" font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.7)">Where most students start</text>
+<text x="545" y="30" font-family="Inter Tight, sans-serif" font-size="13" font-weight="600" fill="#8CC8FF" text-anchor="end">Steady, consistent effort</text>
+</svg><p class="chart-cap">Illustrative — the shape of a school year with consistent tutoring, not a guaranteed timeline.</p></div>
   </div>
 </section>
 
-<section class="pull-quote-section no-border">
+<section style="padding-top:0">
+  <div class="wrap quote rv">
+    
+    <blockquote>"The gap between where a student is and where they're capable of being is rarely about talent. It's about having someone in their corner every week."</blockquote>
+    <cite>Vanguard Tutoring</cite>
+  </div>
+</section>
+
+<section id="explore" style="padding-top:0">
   <div class="wrap">
-    <div class="pull-quote" data-aos="fade-up">
-      <span class="mark-big">
-        <svg viewBox="0 0 40 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 6L18 12L3 18" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 6L33 12L18 18" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </span>
-      <blockquote>"The gap between where a student <em>is</em> and where they're <em>capable</em> of being is rarely about talent. It's about having someone in their corner every week."</blockquote>
-      <cite>— Vanguard Tutoring</cite>
+    <div class="head rv"><div class="eyebrow">Explore</div><h2>Find the right starting point.</h2></div>
+    <div class="cards3">
+      <a class="lcard rv" href="subjects.html"><span class="num">01</span><h3>Subjects &amp; rates</h3><p>Reading, math, AP classes, and SAT/ACT prep — grade levels and hourly rates for each.</p><span class="go"><span class="arrow"></span>View subjects</span></a>
+      <a class="lcard rv" href="sat-act.html" style="transition-delay:80ms"><span class="num">02</span><h3>SAT/ACT prep</h3><p>A four-year roadmap for spreading test prep out, instead of cramming it into junior year.</p><span class="go"><span class="arrow"></span>Read the roadmap</span></a>
+      <a class="lcard rv" href="accelerating-math.html" style="transition-delay:160ms"><span class="num">03</span><h3>Accelerating math</h3><p>What credit-by-exam is, how to check eligibility, and signs your child might be a candidate.</p><span class="go"><span class="arrow"></span>See the checklist</span></a>
     </div>
   </div>
 </section>
 
-<section class="accomplishments-section">
+<section id="process" style="padding-top:0">
   <div class="wrap">
-    <div class="accomplishments-scroll" data-aos="fade-up">
-      <div class="accomplishment-card">
-        <span class="acc-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <p>Tutored <strong>5+ students</strong> through Credit-by-Exam to skip an entire math level.</p>
-      </div>
-      <div class="accomplishment-card">
-        <span class="acc-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <p>Helped a student raise their <strong>SAT score by 300 points</strong> across one prep cycle.</p>
-      </div>
-      <div class="accomplishment-card">
-        <span class="acc-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <p>Guided a student from a <strong>C to an A</strong> in AP Physics in a single semester.</p>
-      </div>
-      <div class="accomplishment-card">
-        <span class="acc-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <p>Helped a past student earn a <strong>perfect math score</strong> on the SAT.</p>
-      </div>
+    <div class="head rv"><div class="eyebrow">How it works</div><h2>Three steps to your first session.</h2></div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h4>Email us</h4><p>Send an email with your student's grade and the subject you need help with.</p></div>
+      <div class="step rv" style="transition-delay:80ms"><div class="n">02</div><h4>We match a tutor</h4><p>Vyaas and Sid figure out who's the best fit for the subject and grade level.</p></div>
+      <div class="step rv" style="transition-delay:160ms"><div class="n">03</div><h4>Schedule a session</h4><p>We confirm a date and time and get your first free 30-minute call on the calendar.</p></div>
     </div>
   </div>
 </section>
 
-<section id="cbe">
-  <div class="wrap">
-    <div class="cbe-panel" data-aos="fade-up">
-      <div class="cbe-tag"><span class="mark small"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>New · Vanguard CBE</div>
-      <h2>Free credit-by-exam diagnostics for grades 6–8.</h2>
-      <p class="dek">Curious whether your child could test out of a math level? Take a free, 20-minute diagnostic to see exactly where they stand — no booking required. If gaps show up, an optional self-paced course walks through them step by step.</p>
-      <div class="cbe-grade-grid">
-        <div class="cbe-grade-card" data-aos="fade-up">
-          <div class="grade-num">Grade 6</div>
-          <p>Free diagnostic, then an optional full self-paced course if gaps show up.</p>
-          <a href="https://helpful-peony-343f73.netlify.app/grade6-diagnostic" target="_blank" rel="noopener">Start free diagnostic →</a>
-        </div>
-        <div class="cbe-grade-card" data-aos="fade-up" data-aos-delay="80">
-          <div class="grade-num">Grade 7</div>
-          <p>Free diagnostic, then an optional full self-paced course if gaps show up.</p>
-          <a href="https://helpful-peony-343f73.netlify.app/grade7-diagnostic" target="_blank" rel="noopener">Start free diagnostic →</a>
-        </div>
-        <div class="cbe-grade-card" data-aos="fade-up" data-aos-delay="160">
-          <div class="grade-num">Grade 8</div>
-          <p>Free diagnostic, then an optional full self-paced course if gaps show up.</p>
-          <a href="https://helpful-peony-343f73.netlify.app/grade8-diagnostic" target="_blank" rel="noopener">Start free diagnostic →</a>
-        </div>
-      </div>
-      <div class="cbe-foot">
-        <a class="cbe-alt" href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener">See all grades &amp; course options →</a>
-        <a class="cbe-alt" href="accelerating-math.html">Not sure if your district even allows this? →</a>
-      </div>
-      <p class="cbe-fineprint">Vanguard CBE is an independent self-paced study tool and is not affiliated with, endorsed by, or administered by UT Austin, Texas Tech, the Texas Education Agency, or any school district. It's built to complement — not replace — your district's official credit-by-exam process.</p>
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="rv"><div class="eyebrow">Questions</div><h2>What parents ask first.</h2></div>
+    <div class="faq-list rv">
+      <details><summary>How much does tutoring cost?</summary><div class="ans">Rates depend on the subject and grade level — the <a href="subjects.html">Subjects &amp; Rates</a> page has the full breakdown. The first 30-minute call is free.</div></details>
+      <details><summary>How do I book a session?</summary><div class="ans">Email us your student's grade, the subject, and a couple of times that work. We reply to confirm a free 30-minute intro call, then go from there.</div></details>
+      <details><summary>Which grades and subjects do you cover?</summary><div class="ans">Core academics for K–9th grade — reading, math, and AP classes — plus <a href="sat-act.html">SAT/ACT prep</a> for grades 8–9.</div></details>
+      <details><summary>Is the first call really free?</summary><div class="ans">Yes. Thirty minutes to understand where your student is and whether tutoring is the right fit. No cost, no obligation.</div></details>
     </div>
   </div>
 </section>
 
-<section id="explore">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow"><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Explore</div>
-      <h2>Find the right starting point.</h2>
-    </div>
-    <div class="link-grid">
-      <a class="link-card" href="subjects.html" data-aos="fade-up">
-        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <h3>Subjects &amp; rates</h3>
-        <p>Reading, math, AP classes, and SAT/ACT prep — grade levels and hourly rates for each.</p>
-        <span class="cell-link">View subjects →</span>
-      </a>
-      <a class="link-card" href="sat-act.html" data-aos="fade-up" data-aos-delay="100">
-        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <h3>SAT/ACT prep</h3>
-        <p>A four-year roadmap for spreading test prep out, instead of cramming it into junior year.</p>
-        <span class="cell-link">Read the roadmap →</span>
-      </a>
-      <a class="link-card" href="accelerating-math.html" data-aos="fade-up" data-aos-delay="200">
-        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <h3>Accelerating math</h3>
-        <p>What credit-by-exam is, how to check eligibility, and signs your child might be a candidate.</p>
-        <span class="cell-link">See the checklist →</span>
-      </a>
-    </div>
-  </div>
+<section id="booking" class="cta"><canvas class="flicker" data-color="10,31,60" aria-hidden="true"></canvas><div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap"><div class="cta-box rv">
+    <div><h2>Email to get started.</h2><p>Reach out with your student's grade, the subject, and your preferred day and time. We'll email you back to confirm a free 30-minute intro call.</p>
+      <div class="hero-actions"><a class="btn btn-navy" href="mailto:isiddharth.prasad@gmail.com">Email us to get started</a></div></div>
+    <div class="contact-card"><div class="k">Email</div><a href="mailto:isiddharth.prasad@gmail.com">isiddharth.prasad@gmail.com</a><div class="k" style="margin-top:16px">Instagram</div><a href="https://instagram.com/vanguardtutoring" target="_blank" rel="noopener">@vanguardtutoring</a></div>
+  </div></div>
 </section>
-
-<section id="process">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow"><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>How it works</div>
-      <h2>Three steps to your first session.</h2>
-    </div>
-    <div class="process-list">
-      <div class="process-step" data-aos="fade-up">
-        <div class="step-num">01</div>
-        <h4>Email us</h4>
-        <p>Send an email with your student's grade and the subject you need help with.</p>
-      </div>
-      <div class="process-step" data-aos="fade-up" data-aos-delay="120">
-        <div class="step-num">02</div>
-        <h4>We match a tutor</h4>
-        <p>Vyaas and Sid figure out who's the best fit for the subject and grade level.</p>
-      </div>
-      <div class="process-step" data-aos="fade-up" data-aos-delay="240">
-        <div class="step-num">03</div>
-        <h4>Schedule a session</h4>
-        <p>We confirm a date and time and get your first free 30-minute call on the calendar.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow"><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M2 4L11 12L2 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 4L20 12L11 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Questions</div>
-      <h2>What parents ask first.</h2>
-    </div>
-    <div class="faq-list" data-aos="fade-up">
-      <details class="faq-item">
-        <summary>How much does tutoring cost?</summary>
-        <div class="faq-answer">Rates depend on the subject and grade level — the <a href="subjects.html">Subjects &amp; Rates</a> page has the full breakdown. The first 30-minute call is free.</div>
-      </details>
-      <details class="faq-item">
-        <summary>How do I book a session?</summary>
-        <div class="faq-answer">Email us your student's grade, the subject, and a couple of times that work. We reply to confirm a free 30-minute intro call, then go from there.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Which grades and subjects do you cover?</summary>
-        <div class="faq-answer">Core academics for K–9th grade — reading, math, and AP classes — plus <a href="sat-act.html">SAT/ACT prep</a> for grades 8–9.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Is the first call really free?</summary>
-        <div class="faq-answer">Yes. Thirty minutes to understand where your student is and whether tutoring is the right fit. No cost, no obligation.</div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section id="booking" class="no-border">
-  <div class="wrap">
-    <div class="booking" data-aos="zoom-in">
-      <div>
-        <h2>Email to get started.</h2>
-        <p>Reach out with your student's grade, the subject, and your preferred day and time. We'll email you back to confirm a free 30-minute intro call.</p>
-        <div class="hero-actions">
-          <a class="btn-primary" href="mailto:isiddharth.prasad@gmail.com">Email us to get started →</a>
-        </div>
-      </div>
-      <div class="booking-contact">
-        <div class="row">
-          <div class="label">Email</div>
-          <a class="value" href="mailto:isiddharth.prasad@gmail.com">isiddharth.prasad@gmail.com</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <footer>
   <div class="wrap">
-    <div>© 2026 Vanguard Tutoring</div>
-    <div class="foot-links">
-      <a href="mailto:isiddharth.prasad@gmail.com">isiddharth.prasad@gmail.com</a>
-      <a href="https://instagram.com/vanguardtutoring" target="_blank" rel="noopener">Instagram</a>
+    <div class="foot-top">
+      <a class="brand" href="index.html" style="color:#fff"><span class="brand-mark"><svg class="chev"><use href="#chev"/></svg></span>Vanguard Tutoring</a>
+      <nav aria-label="Footer"><a href="subjects.html">Subjects &amp; rates</a><a href="sat-act.html">SAT/ACT prep</a><a href="accelerating-math.html">Accelerating math</a><a href="https://helpful-peony-343f73.netlify.app/" target="_blank" rel="noopener">Free CBE diagnostic</a><a href="https://instagram.com/vanguardtutoring" target="_blank" rel="noopener">Instagram</a></nav>
     </div>
+    <div class="foot-bottom"><span>© 2026 Vanguard Tutoring · Frisco, TX</span><a href="mailto:isiddharth.prasad@gmail.com">isiddharth.prasad@gmail.com</a></div>
   </div>
 </footer>
-
 <script>
-  document.querySelectorAll('.quiz-option').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      document.querySelectorAll('.quiz-option').forEach(function (b) { b.classList.remove('selected'); });
-      btn.classList.add('selected');
-      document.getElementById('quizResponseText').textContent = btn.getAttribute('data-response');
-      document.getElementById('quizResponse').classList.add('show');
-    });
-  });
-</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-<script>
-  AOS.init({
-    duration: 650,
-    easing: 'ease-out',
-    once: true,
-    offset: 60,
-    disable: function () {
-      return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* Floating math, science and reading snippets behind the white sections.
+   Each snippet gets its own grid cell and only drifts inside it, so none overlap or get cut off. */
+(()=>{
+  const MATH=['x² + 5x + 6 = 0','a² + b² = c²','y = mx + b','f(x) = 3x − 7','A = πr²','(x − 2)² = 25','√144 = 12','sin²θ + cos²θ = 1','d/dx x³ = 3x²','log₂ 8 = 3','2x + 3y = 12','m = Δy / Δx','∫ 2x dx = x² + C','3⁴ × 3² = 3⁶','|x − 3| = 5','A = ½bh'];
+  const SCI=['F = ma','E = mc²','H₂O','PV = nRT','v = d / t','KE = ½mv²','DNA → RNA → protein','pH = −log[H⁺]','6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂','NaCl','p = mv','V = IR'];
+  const READ=['main idea','however, therefore','context clues','simile vs. metaphor','claim → evidence','; joins two sentences','the author suggests…','tone: hopeful','subject–verb agreement','In other words,','theme','For example,'];
+  const POOL=[...MATH.map(t=>[t,'m']),...SCI.map(t=>[t,'s']),...READ.map(t=>[t,'r'])];
+  const skip=['hero','cta','cbe','tutors','page-hero','stats'];
+  const rnd=(a,b)=>a+Math.random()*(b-a);
+  const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const OBST='h1,h2,h3,h4,p,li,blockquote,cite,.eyebrow,.btn,.cell,.signs,.callout,.tutor,.quiz-card,.chart-card,.lcard,.step,details,.rate,.road-item,.list-card,.fit,.note,.options,.answer';
+  const hit=(a,b)=>a[0]<b[2]&&b[0]<a[2]&&a[1]<b[3]&&b[1]<a[3];
+  const build=sec=>{
+    let box=sec.querySelector(':scope > .eqs'); if(box) box.remove();
+    box=document.createElement('div');box.className='eqs';box.setAttribute('aria-hidden','true');sec.prepend(box);
+    const S=sec.getBoundingClientRect(),W=S.width,H=S.height; if(!W||!H) return;
+    const obs=[...sec.querySelectorAll(OBST)].filter(e=>!e.closest('.eqs')).map(e=>{const r=e.getBoundingClientRect();return [r.left-S.left-14,r.top-S.top-14,r.right-S.left+14,r.bottom-S.top+14]});
+    const placed=[]; const items=shuffle(POOL.slice()); let k=0;
+    const step=W<620?60:80, tries=[];
+    for(let y=12;y<H-30;y+=step/2)for(let x=8;x<W-40;x+=step)tries.push([x+rnd(-10,10),y+rnd(-6,6)]);
+    shuffle(tries);
+    for(const [x0,y0] of tries){
+      if(placed.length>=Math.max(4,Math.round(W*H/90000)))break;
+      const [txt,kind]=items[k%items.length];
+      const s=document.createElement('span');s.className='eq eq-'+kind;s.textContent=txt;
+      const fs=W<620?rnd(16,22):rnd(20,30);s.style.fontSize=fs+'px';s.style.left='0';s.style.top='0';box.appendChild(s);
+      const w=s.offsetWidth,h=s.offsetHeight,dx=rnd(18,40),dy=rnd(12,26);
+      const bb=[x0-dx-6,y0-dy-6,x0+w+dx+6,y0+h+dy+6];
+      if(bb[0]<0||bb[1]<0||bb[2]>W||bb[3]>H||obs.some(o=>hit(bb,o))||placed.some(o=>hit(bb,o))){s.remove();continue}
+      placed.push(bb);k++;
+      s.style.left=x0+'px';s.style.top=y0+'px';
+      s.style.setProperty('--dx',(Math.random()<.5?-dx:dx)+'px');s.style.setProperty('--dy',(Math.random()<.5?-dy:dy)+'px');s.style.setProperty('--r',rnd(-6,6)+'deg');
+      s.style.animationDuration=rnd(4.5,7.5)+'s';s.style.animationDelay='-'+rnd(0,7)+'s';
+      if(still)s.style.animation='none';
     }
-  });
+  };
+  const secs=[...document.querySelectorAll('body > section')].filter(sec=>!skip.some(k=>sec.classList.contains(k)));
+  secs.forEach(sec=>{sec.classList.add('has-eqs');build(sec)});
+  let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(()=>secs.forEach(build),250)});
+  document.fonts&&document.fonts.ready.then(()=>setTimeout(()=>secs.forEach(build),300));
+})();
+
+/* Flickering grid background, vanilla port of Magic UI's FlickeringGrid (MIT, magicui.design) */
+document.querySelectorAll('canvas.flicker').forEach(cv=>{
+  const ctx=cv.getContext('2d'); if(!ctx) return;
+  const rgb=cv.dataset.color||'10,31,60', size=4, gap=7, maxO=.22, chance=.25;
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let cols=0, rows=0, sq=null, dpr=1, last=0, vis=false;
+  const setup=()=>{const r=cv.parentElement.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);cv.width=r.width*dpr;cv.height=r.height*dpr;cols=Math.ceil(r.width/(size+gap));rows=Math.ceil(r.height/(size+gap));sq=new Float32Array(cols*rows);for(let i=0;i<sq.length;i++)sq[i]=Math.random()*maxO;draw()};
+  const draw=()=>{ctx.clearRect(0,0,cv.width,cv.height);for(let i=0;i<cols;i++)for(let j=0;j<rows;j++){ctx.fillStyle='rgba('+rgb+','+sq[i*rows+j]+')';ctx.fillRect(i*(size+gap)*dpr,j*(size+gap)*dpr,size*dpr,size*dpr)}};
+  const tick=t=>{if(!vis)return;const dt=Math.min((t-last)/1000,.1);last=t;for(let i=0;i<sq.length;i++)if(Math.random()<chance*dt)sq[i]=Math.random()*maxO;draw();requestAnimationFrame(tick)};
+  new ResizeObserver(setup).observe(cv.parentElement);
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!still){last=performance.now();requestAnimationFrame(tick)}}).observe(cv);
+});
+
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));}
+</script>
+<script>
+document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');document.getElementById('answerText').textContent=b.dataset.response;document.getElementById('answer').classList.add('show')}));
 </script>
 </body>
 </html>
