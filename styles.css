@@ -333,3 +333,13 @@ section.has-eqs{position:relative;isolation:isolate;overflow:hidden}
 @keyframes eqdrift{from{transform:translate(calc(var(--dx) * -1),calc(var(--dy) * -1)) rotate(var(--r))}to{transform:translate(var(--dx),var(--dy)) rotate(calc(var(--r) * -1))}}
 @media(max-width:620px){.eq{opacity:.14}.eq-r{opacity:.1}}
 @media (prefers-reduced-motion:reduce){.eq{animation:none}}
+
+/* v4: real Vanguard logo in place of the chevron mark */
+.brand-logo{width:40px;height:40px;border-radius:50%;flex:none;display:block;background:#fff;box-shadow:0 0 0 1.5px rgba(10,31,60,.15)}
+footer .brand-logo{box-shadow:none}
+
+/* v5: newsletter band on home page */
+.signup-band{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:32px;align-items:center;padding:32px;border:1.5px solid var(--navy);border-radius:12px;box-shadow:6px 6px 0 var(--navy);background:var(--sky)}
+.signup-band h2{font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.03em}
+.signup-band p{margin-top:10px;color:var(--navy)}
+@media(max-width:820px){.signup-band{grid-template-columns:1fr}}
